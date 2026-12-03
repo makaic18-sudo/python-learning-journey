@@ -26,3 +26,4 @@ names_tuples.insert(89, "John")
 names_tuples.remove("Ali Akbar")
 names_tuples.reverse("Babar")
 print(names_tuples)
+

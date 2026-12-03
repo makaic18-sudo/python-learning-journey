@@ -36,3 +36,15 @@ dict_3 = demo_dict.popitem()
 print(dict_3)
 demo_dict.update["keys" : 434]
 print(demo_dict)
+if "names" in demo_dict:
+    print("It is present")
+else:
+    print("It is not present")
+if "ali" in demo_dict.keys():
+    print("Correct")
+else:
+    print("Wrong")
+if "person 02" in demo_dict:
+    print("Correct")
+else:
+    print("Wrong")
