@@ -19,7 +19,7 @@ else:
 if number <= number3:
     print("Done")
 if number2 == number2:
-    print("Complete")
+   print("Complete")
 else:
     print("Fails")
 demo_string = "we are learning Python"
@@ -44,7 +44,7 @@ if "We" in demos or "ar" in demos:
     print("This is correct")
 else:
     print("This is incorrect")
-dune = "Hey everyone we are here"
+dune = "Hey everyone we are here"#
 if "eve" in dune or "here" in dune:
     print("Correct")
 else:
@@ -71,10 +71,25 @@ khan = 5646546
 print("Correct") if john > khan else print("This is correct")
 length = input("Enter the number:")
 breadth = input("Enter another number:")
-if type(length) == int and type(breadth) == int:
+print(type(length))
+if length.digit() == int and breadth.digit() == int:
     if length == breadth:
         print("It is square")
     else:
         print("It is not a square")
 else:
     print("Wrong please enter an integer")
+for item in ["ali", 55, 66]:
+    print(item)
+for variable in [34, 56, "John"]:
+    print(variable)
+ali = "Khan"
+for item in range(10, 33, 55):
+    print(ali)
+khan = "ali"
+for variable in range(10, 44, 55):
+    print(variable)
+junu = "Babar"
+for char in junu:
+    if char == "ali":
+        print("ali is present")
