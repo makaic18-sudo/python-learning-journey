@@ -93,3 +93,9 @@ junu = "Babar"
 for char in junu:
     if char == "ali":
         print("ali is present")
+for key, value in demo_dict.items():
+    if type(value) == dict:
+    for key2, value2 in value.items():
+    print(key)
+    continue
+    print(f'{key} and {value}')
